@@ -1,14 +1,14 @@
 ###Supplies and their relative cost 
 1. 1 - Arduino Uno Micro Controllers ~$25
 2. Wires ~$0.10
-3. 1 1kΩ Resistors ~$0.10 
-4. 4x3 Keypad ~$2.50
-5. 16x2 LCD Module ~$15
+3. 1 - 1kΩ Resistors ~$0.10 
+4. 1 - 4x3 Keypad ~$2.50
+5. 1 - 16x2 LCD Module ~$15
 6. 1 Piezo Speaker ~$2
 7. 1 PIR Motion Sensor ~$10
-8. 2 Breadboards ~$10
+8. 2 Breadboards ~$5 each
 
-       Total Cost: $64.70
+Total Cost: $64.70
 
 
 
