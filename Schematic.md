@@ -1,6 +1,6 @@
-#Alarm System Picture 
+###Alarm System Picture 
 
-#Alarm System Schematic 
+###Alarm System Schematic 
 ![](http://i.imgur.com/OsMGwDz.png)
 
-#Alarm System Circuit Diagram
+###Alarm System Circuit Diagram
