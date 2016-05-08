@@ -1,13 +1,13 @@
 ###Coding and Schematic References
 ***
 **4x3 Keypad Schematic Reference**
-* http://www.electroschematics.com/12446/arduino-with-keypad/    
+* [Click Here To Be Directed to the Page](http://www.electroschematics.com/12446/arduino-with-keypad/)    
 
 **4x3 Keypad Coding With 16x2 LCD Module**
-* http://www.microcontroller-project.com/alphanumeric-keypad-with-arduino.html    
+* [Click Here To Be Directed to the Page](http://www.microcontroller-project.com/alphanumeric-keypad-with-arduino.html)    
 
 **4x3 Keypad Coding with the use of passwords**
-* http://playground.arduino.cc/Main/KeypadPassword    
+* [Click Here To Be Directed to the Page](http://playground.arduino.cc/Main/KeypadPassword)    
 
 ***
 ####Data sheet references & Hookup Guides
