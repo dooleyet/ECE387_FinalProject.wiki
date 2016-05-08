@@ -1,3 +1,4 @@
+***
 ###Supplies and their relative cost 
 1. 1 - Arduino Uno Micro Controllers ~$25
 2. Wires ~$0.10
@@ -10,7 +11,7 @@
 
 **Total Cost: 64.70**
 
-
+***
 
 ### Links that I used to order our items I didn't have 
 * [Breadboards](https://www.sparkfun.com/products/9567) 
