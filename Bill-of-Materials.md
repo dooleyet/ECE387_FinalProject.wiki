@@ -8,11 +8,11 @@
 7. 1 PIR Motion Sensor ~$10
 8. 2 Breadboards ~$5 each
 
-**Total Cost: 4.70**
+**Total Cost: 64.70**
 
 
 
-### Links that we used to order our items (Note: Arduino,Wires,Transistors, and Resistors not included) 
+### Links that I used to order our items I didn't have 
 * [Breadboards](https://www.sparkfun.com/products/9567) 
 * [PIR motion sensor](https://www.sparkfun.com/products/13285)
 * [Piezo](https://www.sparkfun.com/products/7950)
