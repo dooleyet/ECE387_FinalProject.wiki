@@ -1,6 +1,6 @@
 ###References
 ***
-    **Keypad Schematic Reference**
+**Keypad Schematic Reference**
 * http://www.electroschematics.com/12446/arduino-with-keypad/    
 **Keypad Coding With LCD Module**
 * http://www.microcontroller-project.com/alphanumeric-keypad-with-arduino.html    
