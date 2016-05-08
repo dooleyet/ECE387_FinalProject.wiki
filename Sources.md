@@ -12,7 +12,7 @@
 ***
 ####Data sheet references & Hookup Guides
 **PIR Motion Sensor**
-* [Hookup Guide] https://learn.sparkfun.com/tutorials/pir-motion-sensor-hookup-guide?_ga=1.229609375.2048048991.1456419856
+* [Hookup Guide]https://learn.sparkfun.com/tutorials/pir-motion-sensor-hookup-guide?_ga=1.229609375.2048048991.1456419856
 
 **16x2 LCD Module**
-* https://www.arduino.cc/en/Tutorial/HelloWorld?from=Tutorial.LiquidCrystal
+* [Hello World!!]https://www.arduino.cc/en/Tutorial/HelloWorld?from=Tutorial.LiquidCrystal
