@@ -8,7 +8,7 @@
 7. 1 PIR Motion Sensor ~$10
 8. 2 Breadboards ~$5 each
 
-   Total Cost: $64.70
+ Total Cost: $64.70
 
 
 
