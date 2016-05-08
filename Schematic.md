@@ -1,5 +1,6 @@
-#Alarm Clock Picture 
+#Alarm System Picture 
 
-#Alarm Clock Schematic 
+#Alarm System Schematic 
 
-#Alarm Clock Circuit Diagram
+
+#Alarm System Circuit Diagram
