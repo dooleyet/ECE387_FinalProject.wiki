@@ -5,6 +5,6 @@ When the system is turned on, the LCD module displays the message "Welcome to yo
 ###Issues and Limitations
 The major limitation I had with this project was the amount of digital I/O pins that were on the Arduino Uno. This MCU only has 14 I/O pins which limited what other modules or LED lights I could add. The LCD module and the keypad both took 6 pins which only left me 2 more pins for the pir sensor and piezo speaker. I had to removed the final row of the 4x3 keypad, making it a 3x3 keypad, because of the limited number of pins I had to work with. 
 ***
-I did attempt to try and increase the number of input pins my system could handle by adding a 595 shift 8-Bit shift register to my LCD matrix. After implementation, I could get the LCD module to display text, but I could not figure out how to sync up my shift register to keypad input. After a couple of weeks of unsuccessful attempts, I decided to remove one row from my keypad matrix which would free up the extra pin I needed for my system.
+I did attempt to try and increase the number of input pins my system could handle by adding a 595 shift 8-Bit shift register to my LCD matrix. After implementation, I could get the LCD module to display text, but I could not figure out how to sync up my shift register to keypad input. After a couple of weeks of unsuccessful attempts, I decided to just use a 3x3 keypad instead.
 
-###References 
+
