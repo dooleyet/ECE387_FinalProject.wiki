@@ -1,5 +1,3 @@
-###Alarm System Picture 
-
 ###Alarm System Schematic 
 ![](http://i.imgur.com/OsMGwDz.png)
 
